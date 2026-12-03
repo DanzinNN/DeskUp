@@ -1,33 +1,35 @@
 # DeskUp
 
-Front-end de uma loja virtual de acessórios para escritório, feito só com HTML e CSS. O site tem quatro telas: início, carrinho, login e cadastro.
+Front-end de uma loja virtual de acessórios para escritório, feito só com HTML e CSS. O site tem três telas: início, carrinho e perfil.
 
 > Empresa fictícia. Os produtos, preços e avaliações são exemplos.
 
 ## Estrutura
 
 ```
-trabalho de web/
-├── index.html                 # tela inicial: banner e grade de 10 produtos
-├── login.html                 # tela de login
-├── cadastro.html              # tela de cadastro
-├── carrinho.html              # tela do carrinho: itens, resumo, cupom e finalizar (ainda não criada)
-├── style.css                  # estilos de todas as telas (cores em variáveis CSS)
+DeskUp/
+├── assets/
+│   ├── css/          # folhas de estilo (ainda vazia)
+│   └── img/          # fotos dos produtos e logo
+├── home.html         # tela inicial: banner e grade de produtos
+├── carrinho.html     # tela do carrinho: itens, resumo, cupom e finalizar
+├── perfil.html       # tela do perfil: dados do cliente e pedidos
 └── README.md
 ```
 
+Estado atual: os três arquivos HTML e a pasta `assets/css/` ainda estão vazios. O layout de cada tela está no Figma.
+
 ## Páginas
 
-- **index.html (Início):** barra lateral com logo, menu e botões de conta; banner "Acessórios inteligentes para o seu escritório"; grade com 10 produtos, cada um com selo de desconto (quando há), avaliação, preço e botão "Adicionar ao carrinho"; rodapé.
-- **carrinho.html (Carrinho):** lista de itens com controle de quantidade, resumo do pedido, campo de cupom e botão "Finalizar compra". A tela está desenhada no Figma, mas ainda não existe em HTML.
-- **login.html (Login):** formulário com e-mail, senha, opção "Lembrar de mim" e link "Esqueci a senha".
-- **cadastro.html (Cadastro):** formulário com nome, e-mail, senha, confirmação de senha e aceite dos termos.
+- **home.html (Início):** cabeçalho com logo, menu lateral e botões de Login e Cadastrar; banner "Acessórios inteligentes para o seu escritório"; grade com 10 produtos, cada um com selo de desconto (quando há), avaliação, preço e botão "Adicionar ao carrinho"; rodapé.
+- **carrinho.html (Carrinho):** lista de itens com controle de quantidade, resumo do pedido, campo de cupom e botão "Finalizar compra".
+- **perfil.html (Perfil):** dados do cliente e histórico de pedidos. Ainda não foi desenhada no Figma.
 
 ## Como usar
 
-1. Abra `index.html` em qualquer navegador moderno.
-2. Use a barra lateral (no celular, a barra fica no topo) para ir ao início, ao login ou ao cadastro.
-3. As telas se adaptam a tablet e celular (quebras em 900 px, 700 px e 420 px).
+1. Abra `home.html` em qualquer navegador moderno.
+2. Use o menu lateral (no celular, o menu fica no topo) para ir ao início, ao carrinho e ao perfil.
+3. As telas devem se adaptar a tablet e celular.
 
 ## Tecnologia
 
@@ -40,12 +42,17 @@ trabalho de web/
 
 Arquivo: https://www.figma.com/design/cVSctY2YCbFr1HJLOCl2EX
 
-Tem o guia de estilos (paleta de cores e tipografia), a home em desktop e mobile, login, cadastro e carrinho. As fotos dos produtos no Figma são placeholders.
+Tem o guia de estilos (paleta de cores e tipografia), a home em desktop e mobile, login, cadastro e carrinho. No Figma, as fotos dos produtos são placeholders; as imagens reais estão em `assets/img/`.
+
+## Imagens
+
+- `assets/img/foto_produto01` a `foto_produto10`: fotos dos 10 produtos. Os produtos 01 a 06, 09 e 10 estão com fundo transparente em PNG. Os produtos 07 (luminária) e 08 (hub USB-C) mantêm o fundo original, porque são fotos.
+- `assets/img/logo_sidebar_deskup.png`: logo da barra lateral, em PNG com fundo transparente.
+- `assets/img/logo_deskup.svg`: logo em SVG.
 
 ## Limitações
 
-- O HTML aponta para `imagens/produtoN.svg`, mas a pasta correta é `tsi_deskup_imagens_svg/`, e os nomes dos arquivos são outros. Por isso, as fotos dos produtos não aparecem como estão no código.
+- As páginas HTML e a folha de estilo ainda não foram escritas.
 - O botão "Adicionar ao carrinho" não faz nada: não há JavaScript nem carrinho.
-- A página `carrinho.html` ainda não foi criada. Por isso, o link do carrinho na barra lateral ainda não existe no site.
-- Os formulários de login e cadastro não validam nem enviam dados. O link "Esqueci a senha" é apenas um marcador (`#`).
+- Os nomes das páginas de login e cadastro existem no Figma, mas não fazem parte da estrutura atual do projeto.
 - Os links "Promoções", "Mais vendidos", "Sobre nós" e "Contato" ainda não levam a páginas próprias.
