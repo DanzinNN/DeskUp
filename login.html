@@ -1,12 +1,68 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="assets/css/style.css">
-    <title>Document</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Login - DeskUp</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style_login.css">
 </head>
+
 <body>
-    
+
+
+<aside>
+    <div class="logo">Desk<span>Up</span></div>
+<p class="slogan">Organize seu espaço, eleve seu foco.</p>
+
+<nav>
+    <a href="home.html">Início</a>
+    <a href="home.html#produtos">Produtos</a>
+    <a href="carrinho.html">Carrinho</a>
+    <a href="home.html#produtos">Promoções</a>
+    <a href="#">Mais vendidos</a>
+    <a href="#">Sobre nós</a>
+    <a href="#">Contato</a>
+</nav>
+
+<div class="botoes-conta">
+    <a href="login.html" class="btn-conta btn-login ativo" aria-current="page">Login</a>
+    <a href="cadastro.html" class="btn-conta btn-cadastrar">Cadastrar</a>
+</div>
+</aside>
+
+<main>
+<section class="auth">
+    <div class="auth-card">
+    <span class="etiqueta">Bem-vindo de volta</span>
+    <h1>Entrar na <em>DeskUp</em></h1>
+    <p class="auth-sub">Acesse sua conta para ver seus pedidos e ofertas.</p>
+
+    <form action="home.html" method="get">
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" autocomplete="email" required>
+
+        <label for="senha">Senha</label>
+        <input type="password" id="senha" name="senha" placeholder="Digite sua senha" autocomplete="current-password" required>
+
+        <div class="linha-opcoes">
+        <label class="check"><input type="checkbox" name="lembrar">Manter conectado</label>
+        <a href="#">Esqueci a senha</a>
+        </div>
+
+        <button type="submit" class="btn-form">Entrar</button>
+    </form>
+
+    <p class="auth-troca">Ainda não tem conta? <a href="cadastro.html">Cadastre-se</a></p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 DeskUp - Empresa fictícia | contato@deskup.com</p>
+</footer>
+</main>
+
 </body>
 </html>

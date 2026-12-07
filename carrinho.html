@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carrinho - DeskUp</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style_carrinho.css">
+</head>
+
+<body>
+
+
+<aside>
+<div class="logo">Desk<span>Up</span></div>
+<p class="slogan">Organize seu espaço, eleve seu foco.</p>
+
+<nav>
+    <a href="home.html">Início</a>
+    <a href="home.html#produtos">Produtos</a>
+    <a href="carrinho.html" aria-current="page">Carrinho</a>
+    <a href="home.html#produtos">Promoções</a>
+    <a href="#">Mais vendidos</a>
+    <a href="#">Sobre nós</a>
+    <a href="#">Contato</a>
+</nav>
+
+<div class="botoes-conta">
+    <a href="login.html" class="btn-conta btn-login">Login</a>
+    <a href="cadastro.html" class="btn-conta btn-cadastrar">Cadastrar</a>
+</div>
+</aside>
+
+<main>
+
+<header class="cabecalho">
+    <h1>Seu <em>carrinho</em></h1>
+    <p>3 produtos · 4 unidades</p>
+</header>
+
+<div class="conteudo-carrinho">
+
+    
+    <section class="itens" aria-label="Itens do carrinho">
+
+    <article class="item">
+        <div class="item-foto">
+        <img src="assets/img/foto_produto01_suporte_notebook.png" alt="Suporte para notebook ajustável">
+        </div>
+        <div class="item-info">
+        <h2>Suporte para notebook ajustável</h2>
+        <p class="item-unitario">Preço unitário: R$ 99,90</p>
+        <button type="button" class="link-remover">Remover</button>
+        </div>
+        <div class="quantidade" role="group" aria-label="Quantidade">
+        <button type="button" aria-label="Diminuir quantidade">–</button>
+        <span>1</span>
+        <button type="button" aria-label="Aumentar quantidade">+</button>
+        </div>
+        <p class="item-total">R$ 99,90</p>
+    </article>
+
+    <article class="item">
+        <div class="item-foto">
+        <img src="assets/img/foto_produto02_organizador_cabos.png" alt="Organizador de cabos">
+        </div>
+        <div class="item-info">
+        <h2>Organizador de cabos</h2>
+        <p class="item-unitario">Preço unitário: R$ 29,90</p>
+        <button type="button" class="link-remover">Remover</button>
+        </div>
+        <div class="quantidade" role="group" aria-label="Quantidade">
+        <button type="button" aria-label="Diminuir quantidade">–</button>
+        <span>2</span>
+        <button type="button" aria-label="Aumentar quantidade">+</button>
+        </div>
+        <p class="item-total">R$ 59,80</p>
+    </article>
+
+    <article class="item">
+        <div class="item-foto">
+        <img src="assets/img/foto_produto06_mousepad.png" alt="Mousepad grande (desk mat)">
+        </div>
+        <div class="item-info">
+        <h2>Mousepad grande (desk mat)</h2>
+        <p class="item-unitario">Preço unitário: R$ 54,90</p>
+        <button type="button" class="link-remover">Remover</button>
+        </div>
+        <div class="quantidade" role="group" aria-label="Quantidade">
+        <button type="button" aria-label="Diminuir quantidade">–</button>
+        <span>1</span>
+        <button type="button" aria-label="Aumentar quantidade">+</button>
+        </div>
+        <p class="item-total">R$ 54,90</p>
+    </article>
+
+    <a href="home.html#produtos" class="continuar">← Continuar comprando</a>
+    </section>
+
+    
+    <aside class="resumo" aria-label="Resumo do pedido">
+    <h2>Resumo do pedido</h2>
+
+    <div class="linha">
+        <span>Subtotal (4 unidades)</span>
+        <span>R$ 214,60</span>
+    </div>
+    <div class="linha">
+        <span>Frete</span>
+        <span>Calculado no checkout</span>
+    </div>
+
+    <hr>
+
+    <div class="linha total">
+        <span>Total</span>
+        <span>R$ 214,60</span>
+    </div>
+
+    <form class="cupom" action="carrinho.html" method="get">
+        <label for="cupom" class="sr-only">Código do cupom</label>
+        <input type="text" id="cupom" name="cupom" placeholder="Código do cupom">
+        <button type="submit" class="btn-aplicar">Aplicar</button>
+    </form>
+
+    <button type="button" class="btn-finalizar">Finalizar compra</button>
+
+    <p class="seguranca">Pagamento seguro · Troca em até 7 dias</p>
+    </aside>
+
+</div>
+
+<footer>
+    <p>© 2026 DeskUp - Empresa fictícia | contato@deskup.com</p>
+</footer>
+
+</main>
+
+</body>
+</html>

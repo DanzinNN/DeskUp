@@ -1,45 +1,186 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="assets/css/style.css">
-    <title>DeskUp</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DeskUp - Acessórios para escritório</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style_homepage.css">
 </head>
+
 <body>
-    <div class="container">
-        <div class="siderbar">
-            <img src="assets/img/logo_sidebar_deskup.png" alt="Logo DeskUp">
-            <h4 class="h4-siderbar">Organize seu espaço, eleve seu foco.</h4>
-            <ul class="siderbar-menu">
-                <li class="menu-item">Início</li>
-                <li class="menu-item">Produtos</li>
-                <li class="menu-item">Carrinho</li>
-                <li class="menu-item">Promoções</li>
-                <li class="menu-item">Mais vendidos</li>
-                <li class="menu-item">Sobre nós</li>
-                <li class="menu-item">Contato</li>
-            </ul>
-            <div class="buttons-siderbar">
-                <button>Login</button>
-            </div>
-            <div class="buttons-siderbar">
-                <button>Cadastrar</button>
-            </div>
-        </div>
-        <section class="banner">
-                <div class="banner-card">
-                    <span class="banner-selo">Novas ofertas</span>
-                    <h1 class="banner-titulo">
-                        Acessórios <span class="destaque">inteligentes</span> para<br>
-                        o seu escritório
-                    </h1>
-                    <p class="banner-texto">
-                        Organize seu espaço de estudo e trabalho com conforto e estilo
-                    </p>
-                    <a href="#" class="banner-botao">Ver produtos</a>
-                </div>
-            </section>
+
+
+<aside>
+<div class="logo">Desk<span>Up</span></div>
+<p class="slogan">Organize seu espaço, eleve seu foco.</p>
+
+<nav>
+    <a href="home.html" aria-current="page">Início</a>
+    <a href="#produtos">Produtos</a>
+    <a href="carrinho.html">Carrinho</a>
+    <a href="home.html#produtos">Promoções</a>
+    <a href="#">Mais vendidos</a>
+    <a href="#">Sobre nós</a>
+    <a href="#">Contato</a>
+</nav>
+
+<div class="botoes-conta">
+    <a href="login.html" class="btn-conta btn-login">Login</a>
+    <a href="cadastro.html" class="btn-conta btn-cadastrar">Cadastrar</a>
+</div>
+</aside>
+
+<main>
+
+
+<section class="banner">
+    <span class="etiqueta">Novas ofertas</span>
+    <h1>Acessórios <em>inteligentes</em> para o seu escritório</h1>
+    <p>Organize seu espaço de estudo e trabalho com conforto e estilo.</p>
+    <a href="#produtos" class="btn-banner">Ver produtos</a>
+</section>
+
+
+<h2 class="titulo" id="produtos">Nossos produtos</h2>
+
+<section class="produtos">
+
+    <article class="card">
+    <div class="foto">
+        <img src="assets/img/foto_produto01_suporte_notebook.png" alt="Suporte para notebook ajustável">
+        <span class="selo">-23%</span>
     </div>
+    <div class="info">
+        <h3>Suporte para notebook ajustável</h3>
+        <div class="avaliacao"><span class="estrelas" aria-label="Nota 4,8 de 5">★★★★★</span><span class="nota">4,8 (212)</span></div>
+        <div class="precos"><span class="preco-antigo">R$ 129,90</span><span class="preco-novo">R$ 99,90</span></div>
+        <button type="button" class="btn-comprar">Adicionar ao carrinho</button>
+    </div>
+    </article>
+
+    <article class="card">
+    <div class="foto">
+        <img src="assets/img/foto_produto02_organizador_cabos.png" alt="Organizador de cabos">
+    </div>
+    <div class="info">
+        <h3>Organizador de cabos</h3>
+        <div class="avaliacao"><span class="estrelas" aria-label="Nota 4,3 de 5">★★★★☆</span><span class="nota">4,3 (158)</span></div>
+        <div class="precos"><span class="preco-novo">R$ 29,90</span></div>
+        <button type="button" class="btn-comprar">Adicionar ao carrinho</button>
+    </div>
+    </article>
+
+    <article class="card">
+    <div class="foto">
+        <img src="assets/img/foto_produto03_porta_canetas.png" alt="Porta-canetas modular">
+        <span class="selo">-20%</span>
+    </div>
+    <div class="info">
+        <h3>Porta-canetas modular</h3>
+        <div class="avaliacao"><span class="estrelas" aria-label="Nota 4,5 de 5">★★★★☆</span><span class="nota">4,5 (97)</span></div>
+        <div class="precos"><span class="preco-antigo">R$ 49,90</span><span class="preco-novo">R$ 39,90</span></div>
+        <button type="button" class="btn-comprar">Adicionar ao carrinho</button>
+    </div>
+    </article>
+
+    <article class="card">
+    <div class="foto">
+        <img src="assets/img/foto_produto04_apoio_punho.png" alt="Apoio ergonômico para punho">
+    </div>
+    <div class="info">
+        <h3>Apoio ergonômico para punho</h3>
+        <div class="avaliacao"><span class="estrelas" aria-label="Nota 4,4 de 5">★★★★☆</span><span class="nota">4,4 (134)</span></div>
+        <div class="precos"><span class="preco-novo">R$ 59,90</span></div>
+        <button type="button" class="btn-comprar">Adicionar ao carrinho</button>
+    </div>
+    </article>
+
+    <article class="card">
+    <div class="foto">
+        <img src="assets/img/foto_produto05_suporte_celular.png" alt="Suporte para celular">
+        <span class="selo">-29%</span>
+    </div>
+    <div class="info">
+        <h3>Suporte para celular</h3>
+        <div class="avaliacao"><span class="estrelas" aria-label="Nota 4,7 de 5">★★★★★</span><span class="nota">4,7 (301)</span></div>
+        <div class="precos"><span class="preco-antigo">R$ 34,90</span><span class="preco-novo">R$ 24,90</span></div>
+        <button type="button" class="btn-comprar">Adicionar ao carrinho</button>
+    </div>
+    </article>
+
+    <article class="card">
+    <div class="foto">
+        <img src="assets/img/foto_produto06_mousepad.png" alt="Mousepad grande (desk mat)">
+        <span class="selo">-21%</span>
+    </div>
+    <div class="info">
+        <h3>Mousepad grande (desk mat)</h3>
+        <div class="avaliacao"><span class="estrelas" aria-label="Nota 4,9 de 5">★★★★★</span><span class="nota">4,9 (188)</span></div>
+        <div class="precos"><span class="preco-antigo">R$ 69,90</span><span class="preco-novo">R$ 54,90</span></div>
+        <button type="button" class="btn-comprar">Adicionar ao carrinho</button>
+    </div>
+    </article>
+
+    <article class="card">
+    <div class="foto">
+        <img class="foto-cheia" src="assets/img/foto_produto07_luminaria.png" alt="Luminária LED de mesa">
+    </div>
+    <div class="info">
+        <h3>Luminária LED de mesa</h3>
+        <div class="avaliacao"><span class="estrelas" aria-label="Nota 4,6 de 5">★★★★☆</span><span class="nota">4,6 (143)</span></div>
+        <div class="precos"><span class="preco-novo">R$ 119,90</span></div>
+        <button type="button" class="btn-comprar">Adicionar ao carrinho</button>
+    </div>
+    </article>
+
+    <article class="card">
+    <div class="foto">
+        <img class="foto-cheia" src="assets/img/foto_produto08_hub_usb_c.png" alt="Hub USB-C 4 portas">
+        <span class="selo">-17%</span>
+    </div>
+    <div class="info">
+        <h3>Hub USB-C 4 portas</h3>
+        <div class="avaliacao"><span class="estrelas" aria-label="Nota 4,2 de 5">★★★★☆</span><span class="nota">4,2 (76)</span></div>
+        <div class="precos"><span class="preco-antigo">R$ 89,90</span><span class="preco-novo">R$ 74,90</span></div>
+        <button type="button" class="btn-comprar">Adicionar ao carrinho</button>
+    </div>
+    </article>
+
+    <article class="card">
+    <div class="foto">
+        <img src="assets/img/foto_produto09_suporte_monitor.png" alt="Suporte de monitor com gaveta">
+    </div>
+    <div class="info">
+        <h3>Suporte de monitor com gaveta</h3>
+        <div class="avaliacao"><span class="estrelas" aria-label="Nota 4,5 de 5">★★★★☆</span><span class="nota">4,5 (64)</span></div>
+        <div class="precos"><span class="preco-novo">R$ 159,90</span></div>
+        <button type="button" class="btn-comprar">Adicionar ao carrinho</button>
+    </div>
+    </article>
+
+    <article class="card">
+    <div class="foto">
+        <img src="assets/img/foto_produto10_apoio_pes.png" alt="Apoio para os pés ergonômico">
+        <span class="selo">-15%</span>
+    </div>
+    <div class="info">
+        <h3>Apoio para os pés ergonômico</h3>
+        <div class="avaliacao"><span class="estrelas" aria-label="Nota 4,4 de 5">★★★★☆</span><span class="nota">4,4 (52)</span></div>
+        <div class="precos"><span class="preco-antigo">R$ 99,90</span><span class="preco-novo">R$ 84,90</span></div>
+        <button type="button" class="btn-comprar">Adicionar ao carrinho</button>
+    </div>
+    </article>
+
+</section>
+
+<footer>
+    <p>© 2026 DeskUp - Empresa fictícia | contato@deskup.com</p>
+</footer>
+
+</main>
+
 </body>
 </html>
